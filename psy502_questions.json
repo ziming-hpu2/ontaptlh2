@@ -1,0 +1,1299 @@
+[
+  {
+    "id": 1,
+    "question": "Yếu tố bẩm sinh, di truyền có vai trò:",
+    "options": [
+      "Là điều kiện vật chất của sự phát triển tâm lí.",
+      "Quy định chiều hướng của sự phát triển tâm lí.",
+      "Quy định sự phát triển tâm lí.",
+      "Quy định khả năng của sự phát triển tâm lí."
+    ],
+    "correct_answer": "Là điều kiện vật chất của sự phát triển tâm lí.",
+    "seen_count": 3,
+    "topic": "Những quy luật và yếu tố phát triển tâm lý chung",
+    "explanation": "Bẩm sinh, di truyền tạo ra tiền đề vật chất (cơ thể, hệ thần kinh, giác quan) cho sự phát triển tâm lí, chứ không trực tiếp quyết định nội dung hay chiều hướng phát triển tâm lí."
+  },
+  {
+    "id": 2,
+    "question": "Sự phát triển tâm lí của trẻ em là:",
+    "options": [
+      "Sự thay đổi về chất lượng các hiện tượng tâm lí.",
+      "Sự tăng lên hoặc giảm đi về số lượng các hiện tượng tâm lí.",
+      "Sự nâng cao khả năng của con người trong cuộc sống.",
+      "Sự tăng lên hoặc giảm đi về số lượng dẫn đến biến đổi về chất lượng của hiện tượng đang được phát triển."
+    ],
+    "correct_answer": "Sự thay đổi về chất lượng các hiện tượng tâm lí.",
+    "seen_count": 2,
+    "topic": "Những quy luật và yếu tố phát triển tâm lý chung",
+    "explanation": "Sự phát triển tâm lí trẻ em không chỉ là tăng giảm về lượng mà bản chất là sự biến đổi về chất lượng các quá trình và thuộc tính tâm lí qua từng giai đoạn lứa tuổi."
+  },
+  {
+    "id": 3,
+    "question": "Sự hình thành và phát triển tâm lí con người được diễn ra theo cơ chế:",
+    "options": [
+      "Sự tác động của môi trường bên ngoài làm biến đổi các yếu tố tâm lí bên trong cho phù hợp với sự biến đổi của môi trường bên ngoài.",
+      "Tác động qua lại giữa yếu tố tâm lí đã có bên trong với môi trường bên ngoài.",
+      "Hình thành các yếu tố tâm lí từ bên ngoài sau đó chuyển vào bên trong của chủ thể.",
+      "Hình thành hoạt động từ bên ngoài và chuyển hoạt động đó vào bên trong của cá nhân và cải tổ lại hình thức của hoạt động đó."
+    ],
+    "correct_answer": "Hình thành hoạt động từ bên ngoài và chuyển hoạt động đó vào bên trong của cá nhân và cải tổ lại hình thức của hoạt động đó.",
+    "seen_count": 3,
+    "topic": "Những quy luật và yếu tố phát triển tâm lý chung",
+    "explanation": "Theo cơ chế chuyển vào trong (nội tâm hóa), tâm lí con người được hình thành từ hoạt động thực tiễn bên ngoài, sau đó chuyển vào bên trong và cải tổ thành cấu trúc tâm lí cá nhân."
+  },
+  {
+    "id": 4,
+    "question": "Anh/chị không tán thành quan niệm nào dưới đây?",
+    "options": [
+      "Con người chỉ tích cực hoạt động khi được xã hội đánh giá.",
+      "Tính tích cực hoạt động sẽ giúp trẻ phát triển tốt nếu được người lớn hướng dẫn chu đáo.",
+      "Con người tỏ thái độ tích cực trước hoàn cảnh ngay từ những tháng, năm đầu tiên của cuộc đời.",
+      "Càng phát triển, hoạt động của cá nhân càng có tính tự giác."
+    ],
+    "correct_answer": "Con người chỉ tích cực hoạt động khi được xã hội đánh giá.",
+    "seen_count": 3,
+    "topic": "Những quy luật và yếu tố phát triển tâm lý chung",
+    "explanation": "Tính tích cực hoạt động của con người bắt nguồn từ nhu cầu, động cơ bên trong chứ không chỉ phụ thuộc vào việc có được xã hội đánh giá hay không."
+  },
+  {
+    "id": 5,
+    "question": "Việc phân chia các giai đoạn lứa tuổi của trẻ em chủ yếu căn cứ vào:",
+    "options": [
+      "Hoạt động đóng vai trò chủ đạo.",
+      "Tính chất của các mối quan hệ xã hội của trẻ em.",
+      "Sự phát triển của các yếu tố cơ thể.",
+      "Đặc điểm tâm lí của lứa tuổi đó."
+    ],
+    "correct_answer": "Hoạt động đóng vai trò chủ đạo.",
+    "seen_count": 3,
+    "topic": "Những quy luật và yếu tố phát triển tâm lý chung",
+    "explanation": "Mỗi giai đoạn lứa tuổi có một hoạt động chủ đạo riêng chi phối sự hình thành các cấu tạo tâm lí mới đặc trưng, nên đây là căn cứ chủ yếu để phân chia lứa tuổi."
+  },
+  {
+    "id": 6,
+    "question": "Học tập nhờ quan sát và bắt chước là tư tưởng của thuyết nào?",
+    "options": [
+      "Văn hóa xã hội",
+      "Học tập xã hội",
+      "Điều kiện hóa tạo tác",
+      "Đa trí tuệ"
+    ],
+    "correct_answer": "Học tập xã hội",
+    "seen_count": 5,
+    "topic": "Các lý thuyết tâm lý học phát triển và học tập",
+    "explanation": "Thuyết học tập xã hội (Albert Bandura) nhấn mạnh con người học được nhiều hành vi mới thông qua việc quan sát người khác (làm mẫu) và bắt chước."
+  },
+  {
+    "id": 7,
+    "question": "Một giáo viên chủ nhiệm lớp đã đề ra quy đinh: \"Học sinh đi học đúng giờ thì không phải dọn vệ sinh lớp học\". Người giáo viên đó đã áp dụng cách thức nào để thúc đẩy hành vi đi học đúng giờ của học sinh?",
+    "options": [
+      "Củng cố âm tính.",
+      "Củng cố dương tính.",
+      "Trừng phạt dương tính.",
+      "Trừng phạt âm tính."
+    ],
+    "correct_answer": "Củng cố âm tính.",
+    "seen_count": 5,
+    "explanation": "Củng cố âm tính là việc loại bỏ một kích thích khó chịu (không phải dọn vệ sinh) khi cá nhân thực hiện hành vi mong muốn (đi học đúng giờ) nhằm làm tăng tần suất hành vi đó."
+  },
+  {
+    "id": 8,
+    "question": "Ý nào đúng với quan niệm của thuyết điều kiện hóa tạo tác?",
+    "options": [
+      "Phản ứng được kích hoạt bởi sự kiện mang tính hệ quả của hành vi.",
+      "Phản ứng mang tính đáp ứng, xuất hiện sau một sự kiện nào đó.",
+      "Phản ứng được kích hoạt bởi các sự kiện.",
+      "Phản ứng được kích hoạt bởi các kích thích."
+    ],
+    "correct_answer": "Phản ứng được kích hoạt bởi sự kiện mang tính hệ quả của hành vi.",
+    "seen_count": 4,
+    "topic": "Các lý thuyết tâm lý học phát triển và học tập",
+    "explanation": "Trong thuyết điều kiện hóa tạo tác (Skinner), hành vi được duy trì hay giảm đi phụ thuộc vào hệ quả (củng cố hoặc trừng phạt) xảy ra sau hành vi đó."
+  },
+  {
+    "id": 9,
+    "question": "Vận dụng lý thuyết “Vùng phát triển gần” trong dạy học, người giáo viên cần lựa chọn phương án nào cho phù hợp?",
+    "options": [
+      "Sử dụng phương pháp quan sát.",
+      "Sử dụng phương pháp thuyết trình.",
+      "Sử dụng phương pháp “giàn giáo”.",
+      "Sử dụng phương pháp giảng giải."
+    ],
+    "correct_answer": "Sử dụng phương pháp “giàn giáo”.",
+    "seen_count": 3,
+    "explanation": "Vận dụng 'Vùng phát triển gần' (Vygotsky), giáo viên dùng phương pháp 'giàn giáo' (scaffolding): hỗ trợ vừa đủ khi học sinh gặp khó khăn rồi giảm dần khi các em tự làm được."
+  },
+  {
+    "id": 10,
+    "question": "Nguyên nhân khiến thiếu niên thường mỏi mệt, chóng mặt, hoa mắt… chủ yếu là do:",
+    "options": [
+      "Sự phát dục.",
+      "Sự phát triển mạnh nhưng thiếu cân đối của hệ cơ.",
+      "Sự phát triển mạnh nhưng thiếu cân đối của hệ xương.",
+      "Sự phát triển mạnh nhưng thiếu cân đối của hệ tuần hoàn."
+    ],
+    "correct_answer": "Sự phát triển mạnh nhưng thiếu cân đối của hệ tuần hoàn.",
+    "seen_count": 3,
+    "explanation": "Ở tuổi thiếu niên, tim phát triển nhanh nhưng mạch máu phát triển chậm hơn, gây mất cân đối hệ tuần hoàn tạm thời dẫn đến hay mỏi mệt, chóng mặt, hoa mắt."
+  },
+  {
+    "id": 11,
+    "question": "Cách đối xử nào với thiếu niên là thích hợp nhất?",
+    "options": [
+      "Thiếu niên vẫn chưa thực sự là người lớn nên cần quan tâm kiểm soát từng cử chỉ, hành động của các em.",
+      "Người lớn cần tôn trọng tính độc lập của các em, để các em hoàn toàn tự quyết định các vấn đề của mình.",
+      "Người lớn cần có quan hệ hợp tác giúp đỡ thiếu niên trên cơ sở tôn trọng, tin tưởng các em.",
+      "Đây là lứa tuổi bướng bỉnh, cần có sự kiểm soát chặt chẽ và biện pháp cứng rắn với các em."
+    ],
+    "correct_answer": "Người lớn cần có quan hệ hợp tác giúp đỡ thiếu niên trên cơ sở tôn trọng, tin tưởng các em.",
+    "seen_count": 3,
+    "topic": "Tâm lý học lứa tuổi thiếu niên",
+    "explanation": "Thiếu niên có 'cảm giác mình là người lớn' mạnh mẽ, nên cách ứng xử phù hợp nhất là tôn trọng, tin tưởng và thiết lập quan hệ hợp tác bình đẳng để định hướng các em."
+  },
+  {
+    "id": 12,
+    "question": "Hoàn cảnh sống và hoạt động của thiếu niên thường:",
+    "options": [
+      "Bao hàm cả yếu tố thúc đẩy và kìm hãm phát triển tính người lớn ở các em.",
+      "Chỉ bao hàm những yếu tố thúc đẩy tính người lớn.",
+      "Không thay đổi nhiều so với lứa tuổi nhi đồng.",
+      "Chỉ bao hàm những yếu tố thúc đẩy duy trì tính trẻ con."
+    ],
+    "correct_answer": "Bao hàm cả yếu tố thúc đẩy và kìm hãm phát triển tính người lớn ở các em.",
+    "seen_count": 3,
+    "topic": "Tâm lý học lứa tuổi thiếu niên",
+    "explanation": "Hoàn cảnh sống của thiếu niên mang tính hai mặt: vừa mở rộng trách nhiệm thúc đẩy tính người lớn, vừa vẫn phụ thuộc kinh tế và bị người lớn quản lý như trẻ con."
+  },
+  {
+    "id": 13,
+    "question": "Sự khủng hoảng trong sự phát triển tâm lí ở tuổi thiếu niên chủ yếu là do:",
+    "options": [
+      "Bản chất, hoàn cảnh xã hội và quan hệ xã hội của trẻ em và sự cải tổ lại hệ thống quan hệ đó của trẻ em.",
+      "Sự phát dục.",
+      "Sự phát triển nhanh, mạnh và không cân đối về thể chất và tâm lí.",
+      "Quan niệm của người lớn về sự phát triển của trẻ em."
+    ],
+    "correct_answer": "Bản chất, hoàn cảnh xã hội và quan hệ xã hội của trẻ em và sự cải tổ lại hệ thống quan hệ đó của trẻ em.",
+    "seen_count": 3,
+    "topic": "Tâm lý học lứa tuổi thiếu niên",
+    "explanation": "Khủng hoảng tuổi thiếu niên không hoàn toàn do sinh học mà chủ yếu bắt nguồn từ mâu thuẫn giữa nhu cầu tự lập với hoàn cảnh sống và kiểu quan hệ cũ của người lớn."
+  },
+  {
+    "id": 14,
+    "question": "Nguyên nhân chủ yếu khiến thiếu niên thường nói \"nhát gừng\", \"cộc lốc\" là:",
+    "options": [
+      "Sự phát triển không cân đối của cơ thể làm các em mệt mỏi, ngại giao tiếp.",
+      "Muốn khẳng định tính người lớn của mình trong quan hệ với người xung quanh.",
+      "Do phản xạ với tín hiệu trực tiếp hình thành nhanh hơn phản xạ với tín hiệu ngôn ngữ.",
+      "Muốn che đậy sự lóng ngóng, vụng về của mình do sự phát triển thiếu cân đối của cơ thể gây ra."
+    ],
+    "correct_answer": "Do phản xạ với tín hiệu trực tiếp hình thành nhanh hơn phản xạ với tín hiệu ngôn ngữ.",
+    "seen_count": 4,
+    "topic": "Tâm lý học lứa tuổi thiếu niên",
+    "explanation": "Ở tuổi thiếu niên, hệ thống tín hiệu thứ nhất (trực tiếp) vẫn chiếm ưu thế nhất định so với hệ thống tín hiệu thứ hai (ngôn ngữ), khiến phản ứng lời nói đôi khi ngắn gọn, cộc lốc."
+  },
+  {
+    "id": 15,
+    "question": "Trong quyển sổ của Liên đã dày cộp lên những câu danh ngôn của các nhà hiền triết. Không hiểu sao Liên rất thích chép những câu danh ngôn và suy nghĩ rất lâu về chúng. Tối, ngồi vào bàn học, Liên tự hỏi: mình 18 tuổi rồi ư? Mình đã làm gì được gì rồi nhỉ? Không, trước hết phải học thật tốt đã rồi mới tính đến việc khác... Việc làm và suy nghĩ của Liên phản ánh đặc trưng nào trong tâm lí tuổi đầu thanh niên?",
+    "options": [
+      "Tuổi đầy hoài bão, ước mơ.",
+      "Tuổi phát triển mạnh mẽ tự ý thức tự tu dưỡng cá nhân.",
+      "Tuổi giàu chất lãng mạn.",
+      "Tuổi phát triển tư duy trừu tượng."
+    ],
+    "correct_answer": "Tuổi phát triển mạnh mẽ tự ý thức tự tu dưỡng cá nhân.",
+    "seen_count": 3,
+    "topic": "Tâm lý học lứa tuổi thanh niên (học sinh THPT)",
+    "explanation": "Hành vi ghi chép danh ngôn, tự soi chiếu bản thân và đặt mục tiêu học tập cho thấy sự phát triển mạnh mẽ của tự ý thức và nhu cầu tự tu dưỡng ở tuổi đầu thanh niên."
+  },
+  {
+    "id": 16,
+    "question": "Điểm nào không phù hợp với đặc điểm tự ý thức của tuổi thanh niên học sinh?",
+    "options": [
+      "Thanh niên học sinh bắt đầu tri giác đặc điểm cơ thể của bản thân.",
+      "Hình ảnh về cơ thể là thành tố quan trọng của tự ý thức ở tuổi thanh niên học sinh.",
+      "Tuổi thanh niên học sinh có nhu cầu tìm hiểu và đánh giá những đặc điểm tâm lý của mình theo quan điểm về mục đích và hoài bão cuộc sống của bản thân.",
+      "Tự ý thức của tuổi thanh niên học sinh phát từ yêu cầu của cuộc sống và hoạt động của bản thân trong tập thể."
+    ],
+    "correct_answer": "Thanh niên học sinh bắt đầu tri giác đặc điểm cơ thể của bản thân.",
+    "seen_count": 3,
+    "topic": "Tâm lý học lứa tuổi thanh niên (học sinh THPT)",
+    "explanation": "Việc bắt đầu tri giác đặc điểm cơ thể của bản thân đã xuất hiện từ tuổi thiếu niên (dậy thì); đến tuổi thanh niên học sinh, các em đã có cái nhìn toàn diện và sâu sắc hơn về phẩm chất nhân cách."
+  },
+  {
+    "id": 17,
+    "question": "Điều nào không đúng với sự phát triển thể chất của lứa tuổi thanh niên học sinh?",
+    "options": [
+      "Đa số các em đang trong thời kỳ phát dục (thời kì dậy thì).",
+      "Đa số có cơ thể phát triển cân đối, khỏe, đẹp như cơ thể người lớn.",
+      "Chiều cao và cân nặng tuy vẫn phát triển nhưng đã có chiều hướng chững lại.",
+      "Sự phát triển hệ thần kinh gần tương đương với hệ thần kinh của người trưởng thành."
+    ],
+    "correct_answer": "Đa số các em đang trong thời kỳ phát dục (thời kì dậy thì).",
+    "seen_count": 3,
+    "topic": "Tâm lý học lứa tuổi thanh niên (học sinh THPT)",
+    "explanation": "Thời kỳ phát dục (dậy thì) diễn ra mạnh nhất ở tuổi thiếu niên (THCS); đến tuổi thanh niên học sinh (THPT), cơ thể đa số các em đã phát triển tương đối ổn định, cân đối."
+  },
+  {
+    "id": 18,
+    "question": "Đặc điểm nào không phản ánh đặc điểm tư duy của tuổi thanh niên học sinh?",
+    "options": [
+      "Tính trực quan của tư duy phát triển.",
+      "Tính phê phán của tư duy phát triển mạnh.",
+      "Tính độc lập của tư duy phát triển.",
+      "Tính chặt chẽ và nhất quán phát triển."
+    ],
+    "correct_answer": "Tính trực quan của tư duy phát triển.",
+    "seen_count": 2,
+    "topic": "Tâm lý học lứa tuổi thanh niên (học sinh THPT)",
+    "explanation": "Đặc trưng nổi bật của tư duy tuổi thanh niên học sinh là tư duy lý luận, tư duy trừu tượng và tính độc lập, phê phán phát triển mạnh chứ không phải tính trực quan."
+  },
+  {
+    "id": 19,
+    "question": "Trong quan hệ với tuổi đầu thanh niên, người lớn thường:",
+    "options": [
+      "Một mặt, đòi hỏi các em phục tùng những yêu cầu của mình, mặt khác lại mong muốn các em tính độc lập, tự giác và ý thức trách nhiệm.",
+      "Mong muốn các em có cách cư xử và khả năng thực hiện các công việc như người lớn",
+      "Đòi hỏi các em phục tùng những yêu cầu của mình đề ra.",
+      "Yêu cầu ở các em tính độc lập và ý thức trách nhiệm."
+    ],
+    "correct_answer": "Một mặt, đòi hỏi các em phục tùng những yêu cầu của mình, mặt khác lại mong muốn các em tính độc lập, tự giác và ý thức trách nhiệm.",
+    "seen_count": 2,
+    "topic": "Tâm lý học lứa tuổi thanh niên (học sinh THPT)",
+    "explanation": "Người lớn thường có thái độ hai mặt với tuổi đầu thanh niên: vừa muốn các em tự lập, có trách nhiệm, nhưng đồng thời vẫn đòi hỏi sự phục tùng theo ý mình."
+  },
+  {
+    "id": 20,
+    "question": "Điểm nào không đúng với việc mở rộng vai trò người lớn của tuổi đầu thanh niên?",
+    "options": [
+      "Trong nhà trường và ngoài xã hội, thái độ của người lớn thể hiện tính chất hai mặt đối với các em tuổi đầu thanh niên: vừa đòi hỏi ở các em tính độc lập, ý thức trách nhiệm, vừa đòi hỏi các em phải thích ứng với yêu cầu của người lớn.",
+      "Trong gia đình thật các em có nhiều quyền lợi và trách nhiệm của người lớn hơn.",
+      "Ngoài xã hội các em đã có quyền công dân.",
+      "Cơ thể các em đã trưởng thành, cân đối và khỏe mạnh, có thể làm được nhiều việc của người lớn."
+    ],
+    "correct_answer": "Cơ thể các em đã trưởng thành, cân đối và khỏe mạnh, có thể làm được nhiều việc của người lớn.",
+    "seen_count": 3,
+    "topic": "Tâm lý học lứa tuổi thanh niên (học sinh THPT)",
+    "explanation": "Sự trưởng thành về cơ thể là đặc điểm sinh học, không phải là biểu hiện trực tiếp của việc mở rộng vai trò xã hội của người lớn ở tuổi đầu thanh niên."
+  },
+  {
+    "id": 21,
+    "question": "Muốn tổ chức thành công quá trình tái tạo nền văn hóa xã hội ở người học, người dạy cần:",
+    "options": [
+      "Biết cách truyền đạt có hiệu quả nhất đối với học sinh.",
+      "Tạo ra tính tích cực trong hoạt động dạy.",
+      "Tạo ra tính tích cực trong hoạt động học của học sinh.",
+      "Biết cách chế biến tài liệu học tập cho phù hợp với đặc điểm nhận thức của học sinh."
+    ],
+    "correct_answer": "Tạo ra tính tích cực trong hoạt động học của học sinh.",
+    "seen_count": 2,
+    "explanation": "Học sinh chỉ có thể lĩnh hội và tái tạo nền văn hóa xã hội khi chính các em tích cực, chủ động tham gia vào hoạt động học tập dưới sự tổ chức của giáo viên."
+  },
+  {
+    "id": 22,
+    "question": "Đối tượng của hoạt động học là:",
+    "options": [
+      "Sự tiếp thu tri thức.",
+      "Tri thức và những kĩ năng, kĩ xảo tương ứng với nói.",
+      "Quá trình nhận thức.",
+      "Tri thức khoa học."
+    ],
+    "correct_answer": "Tri thức và những kĩ năng, kĩ xảo tương ứng với nói.",
+    "seen_count": 2,
+    "explanation": "Đối tượng của hoạt động học là hệ thống tri thức khoa học và những kĩ năng, kĩ xảo tương ứng với tri thức đó để người học chiếm lĩnh."
+  },
+  {
+    "id": 23,
+    "question": "Dạy học và phát triển trí tuệ có mối quan hệ với nhau vì:",
+    "options": [
+      "Dạy học và phát triển trí tuệ là hai vấn đề khác nhau của một quá trình đi đến sự phát triển trí tuệ của học sinh.",
+      "Dạy học bao giờ cũng gắn liền với sự phát triển trí tuệ và không thể có sự phát triển trí tuệ ngoài quá trình dạy học.",
+      "Mục đích của dạy học là phát triển trí tuệ cho học sinh và phát triển trí tuệ là điều kiện của dạy học.",
+      "Dạy học định hướng và thúc đẩy sự phát triển trí tuệ."
+    ],
+    "correct_answer": "Mục đích của dạy học là phát triển trí tuệ cho học sinh và phát triển trí tuệ là điều kiện của dạy học.",
+    "seen_count": 2,
+    "explanation": "Dạy học và phát triển trí tuệ có quan hệ biện chứng: dạy học hướng tới mục tiêu phát triển trí tuệ, đồng thời trình độ phát triển trí tuệ lại là điều kiện để tiếp thu nội dung dạy học cao hơn."
+  },
+  {
+    "id": 24,
+    "question": "Hoạt động học hướng vào làm thay đổi:",
+    "options": [
+      "Động cơ của hoạt động.",
+      "Đối tượng của hoạt động.",
+      "Chủ thể của hoạt động.",
+      "Khách thể của hoạt động."
+    ],
+    "correct_answer": "Chủ thể của hoạt động.",
+    "seen_count": 2,
+    "explanation": "Khác với hoạt động lao động làm biến đổi đối tượng vật chất bên ngoài, hoạt động học hướng vào làm thay đổi chính chủ thể (người học) về tri thức, kĩ năng và nhân cách."
+  },
+  {
+    "id": 25,
+    "question": "Chỉ sau hai lần giải các bài tập cùng loại, học sinh đã nắm được cách giải tổng quát của loại bài tập đó. Điều này chứng tỏ sự phát triển của phẩm chất trí tuệ nào?",
+    "options": [
+      "Tính tiết kiệm của tư duy.",
+      "Tốc độ khái quát hóa.",
+      "Tốc độ định hướng trí tuệ.",
+      "Tính mềm dẻo của trí tuệ."
+    ],
+    "correct_answer": "Tốc độ khái quát hóa.",
+    "seen_count": 1,
+    "explanation": "Nắm được cách giải tổng quát chỉ sau vài bài tập cùng loại phản ánh tốc độ khái quát hóa nhanh — một phẩm chất quan trọng của trí tuệ."
+  },
+  {
+    "id": 26,
+    "question": "Quá trình hình thành khái niệm cho học sinh trong dạy học là quá trình:",
+    "options": [
+      "Chuyển hóa khái niệm từ đầu giáo viên sang đầu học sinh.",
+      "Giáo viên tổ chức, điều khiển hoạt động học của học sinh nhằm giúp các em tái tạo lại những năng lực thực tiễn của loài người được gửi gắm trong thế giới đối tượng cho bản thân.",
+      "Giáo viên hệ thống hóa những kinh nghiệm vốn có trong bản thân học sinh để hình thành ở các em những khái niệm khoa học.",
+      "Giáo viên mô tả, giảng giải để học sinh nắm được định nghĩa, khái niệm."
+    ],
+    "correct_answer": "Giáo viên tổ chức, điều khiển hoạt động học của học sinh nhằm giúp các em tái tạo lại những năng lực thực tiễn của loài người được gửi gắm trong thế giới đối tượng cho bản thân.",
+    "seen_count": 1,
+    "explanation": "Hình thành khái niệm trong dạy học không phải là truyền thụ máy móc định nghĩa mà là tổ chức cho học sinh tự hành động với đối tượng để tái tạo lại bản chất khái niệm cho bản thân."
+  },
+  {
+    "id": 27,
+    "question": "Điểm nào dưới đây không thuộc về các khâu của việc hình thành khái niệm khoa học cho học sinh?",
+    "options": [
+      "Làm xuất hiện nhu cầu nhận thức ở học sinh.",
+      "Tổ chức học hành động trên đối tượng để phát hiện ra các dấu hiệu bản chất của đối tượng và mô hình hóa các dấu hiệu đó (phát biểu định nghĩa).",
+      "Vận dụng định nghĩa (triển khai mô hình)",
+      "Tổ chức cho học sinh hành động với các đối tượng chứa đựng khái niệm, nhằm tách những thuộc tính chung, bản chất để khái quát thành khái niệm."
+    ],
+    "correct_answer": "Vận dụng định nghĩa (triển khai mô hình)",
+    "seen_count": 3,
+    "explanation": "Các khâu cơ bản gồm: làm nảy sinh nhu cầu nhận thức, tổ chức hành động phát hiện dấu hiệu bản chất, mô hình hóa và luyện tập vận dụng khái niệm; 'vận dụng định nghĩa (triển khai mô hình)' không phải là một khâu chuẩn."
+  },
+  {
+    "id": 28,
+    "question": "∷ Cách hiểu nào KHÔNG ĐÚNG về động cơ đạo đức trong các động cơ sau:",
+    "options": [
+      "Động cơ thể hiện sức mạnh của hành vi đạo đức.",
+      "Động cơ đạo đức thể hiện giá trị của hành vi đạo đức.",
+      "Động cơ có thể mâu thuẫn với mục đích trực tiếp của hành động cụ thể.",
+      "Động cơ đạo đức là động cơ có ý nghĩa về đạo đức."
+    ],
+    "correct_answer": "Động cơ thể hiện sức mạnh của hành vi đạo đức.",
+    "seen_count": 4,
+    "explanation": "Động cơ đạo đức thể hiện nguyên nhân, mục đích thúc đẩy hành vi đạo đức; còn sức mạnh của hành vi đạo đức được thể hiện qua ý chí và nghị lực."
+  },
+  {
+    "id": 29,
+    "question": "∷ Yếu tố xóa đi khoảng cách giữa ý thức đạo đức và hành vi đạo đức, làm ý thức đạo đức thống nhất với hành vi đạo đức là:",
+    "options": [
+      "Tình cảm đạo đức.",
+      "Thói quen đạo đức.",
+      "Thiện chí.",
+      "Niềm tin đạo đức."
+    ],
+    "correct_answer": "Thói quen đạo đức.",
+    "seen_count": 4,
+    "explanation": "Thói quen đạo đức biến những chuẩn mực đạo đức thành hành vi tự động, bền vững, nhờ đó xóa đi khoảng cách giữa nhận thức (biết) và hành động (làm)."
+  },
+  {
+    "id": 30,
+    "question": "∷ Yếu tố nào trong các yếu tố sau tác động vào niềm tin đạo đức?",
+    "options": [
+      "Tiếp xúc với người thực việc thực.",
+      "Học môn đạo đức được nghe giáo viên giảng về những tri thức đạo đức khái quát và hệ thống.",
+      "Tác động của các môn văn hóa khác (đặc biệt các môn khoa học xã hội).",
+      "Các hình tượng nghệ thuật trong hoạt động ngoại khóa."
+    ],
+    "correct_answer": "Tiếp xúc với người thực việc thực.",
+    "seen_count": 3,
+    "explanation": "Niềm tin đạo đức được củng cố mạnh mẽ nhất thông qua trải nghiệm thực tế và tiếp xúc với những tấm gương người thực việc thực sống động."
+  },
+  {
+    "id": 31,
+    "question": "∷ Điều kiện nào KHÔNG PHẢI là công việc của giáo viên khi giúp đỡ cho học sinh tự tu dưỡng?",
+    "options": [
+      "Cần nắm mục đích, phương pháp, tổ chức tu dưỡng của học sinh để giúp các em định hướng đúng.",
+      "Làm cho học sinh hiểu rằng tự kiểm tra đánh giá thường xuyên là việc làm không thể thiếu của sự tự tu dưỡng.",
+      "Làm cho học sinh hiểu rằng phải tự tu dưỡng trong hoạt động thực tiễn mới đạt hiệu quả.",
+      "Lập kế hoạch tự tu dưỡng cho học sinh, trong đó nêu rõ nét đạo đức cần rèn luyện, củng cố hay khắc phục."
+    ],
+    "correct_answer": "Lập kế hoạch tự tu dưỡng cho học sinh, trong đó nêu rõ nét đạo đức cần rèn luyện, củng cố hay khắc phục.",
+    "seen_count": 3,
+    "explanation": "Tự tu dưỡng phải do chính học sinh tự giác lập kế hoạch và thực hiện; giáo viên chỉ đóng vai trò hướng dẫn, gợi ý và hỗ trợ chứ không làm thay kế hoạch cho các em."
+  },
+  {
+    "id": 32,
+    "question": "∷ Trong tự tu dưỡng của cá nhân thì:",
+    "options": [
+      "Ý chí là quan trọng hơn mục đích.",
+      "Cá nhân lên kế hoạch và quyết tâm thực hiện với sự hỗ trợ của bên ngoài.",
+      "Phải tự cá nhân lên kế hoạch và thực hiện, không cần sự tác động của bên ngoài.",
+      "Không phụ thuộc sự phát triển của cá nhân mà phụ thuộc ý chí của cá nhân đó."
+    ],
+    "correct_answer": "Cá nhân lên kế hoạch và quyết tâm thực hiện với sự hỗ trợ của bên ngoài.",
+    "seen_count": 2,
+    "explanation": "Bản chất của tự tu dưỡng là cá nhân tự đặt mục tiêu, lập kế hoạch và kiên trì rèn luyện bản thân, kết hợp với sự định hướng, hỗ trợ từ tập thể và giáo viên."
+  },
+  {
+    "id": 33,
+    "question": "∷ Tính tự giác của hành vi đạo đức được thể hiện ở:",
+    "options": [
+      "Tính tính tích cực của thể hành động.",
+      "Tính tự nguyện của chủ thể hành động.",
+      "Ý thức được mục đích và ý nghĩa hành động.",
+      "Ý thức được kết quả hành động và tự nguyện thực hiện."
+    ],
+    "correct_answer": "Ý thức được kết quả hành động và tự nguyện thực hiện.",
+    "seen_count": 4,
+    "explanation": "Hành vi đạo đức mang tính tự giác khi chủ thể nhận thức rõ ý nghĩa, hậu quả của việc làm và tự nguyện thực hiện chứ không phải do ép buộc."
+  },
+  {
+    "id": 34,
+    "question": "Biết lường trước phản ứng của học sinh khi tác động đến các em là biểu hiện của:",
+    "options": [
+      "Năng lực chế biến tài liệu.",
+      "Năng lực nắm vững kĩ thuật dạy học.",
+      "Năng lực hiểu học sinh.",
+      "Năng lực cảm hóa học sinh."
+    ],
+    "correct_answer": "Năng lực hiểu học sinh.",
+    "seen_count": 5,
+    "explanation": "Khả năng dự đoán, lường trước phản ứng tâm lí của học sinh trước mỗi tác động sư phạm là biểu hiện điển hình của năng lực hiểu học sinh."
+  },
+  {
+    "id": 35,
+    "question": "Kĩ năng thiết kế được những bước đi dẫn dắt học sinh phát hiện ra khái niệm là thuộc về:",
+    "options": [
+      "Năng lực chế biến tài liệu.",
+      "Năng lực hiểu học sinh.",
+      "Năng lực nắm vững kĩ thuật dạy học.",
+      "Năng lực ngôn ngữ."
+    ],
+    "correct_answer": "Năng lực nắm vững kĩ thuật dạy học.",
+    "seen_count": 4,
+    "explanation": "Thiết kế các bước dẫn dắt học sinh tự khám phá, chiếm lĩnh khái niệm thuộc về năng lực nắm vững kĩ thuật dạy học của người giáo viên."
+  },
+  {
+    "id": 36,
+    "question": "Yếu tố nào dưới đây không là đặc trưng của năng lực giáo dục của người thầy giáo?",
+    "options": [
+      "Năng lực giao tiếp.",
+      "Năng lực vạch dự án phát triển nhân cách người học sinh.",
+      "Năng lực cảm hóa học sinh và năng lực khéo léo ứng xử sư phạm.",
+      "Năng lực thiết kế tài liệu."
+    ],
+    "correct_answer": "Năng lực thiết kế tài liệu.",
+    "seen_count": 2,
+    "explanation": "Năng lực thiết kế/chế biến tài liệu thuộc nhóm năng lực dạy học, không thuộc nhóm năng lực giáo dục (như cảm hóa, vạch dự án phát triển nhân cách, giao tiếp sư phạm...)."
+  },
+  {
+    "id": 37,
+    "question": "Cơ sở để hình thành thế giới quan khoa học của người thầy giáo là:",
+    "options": [
+      "Thực tế cuộc sống.",
+      "Có tình cảm nghề nghiệp.",
+      "Có tư tưởng đúng.",
+      "Có hiểu biết sâu rộng."
+    ],
+    "correct_answer": "Thực tế cuộc sống.",
+    "seen_count": 5,
+    "explanation": "Thế giới quan khoa học của người thầy giáo được hình thành và kiểm nghiệm trên cơ sở thực tế cuộc sống kết hợp với tri thức khoa học và trải nghiệm nghề nghiệp."
+  },
+  {
+    "id": 38,
+    "question": "Phẩm chất nào không phù hợp với tình cảm nghề dạy học:",
+    "options": [
+      "Lòng yêu người, yêu nghề.",
+      "Các phẩm chất đạo đức nghề nghiệp.",
+      "Thế giới quan Mac-Leenin, lý tưởng đào tạo thế hệ trẻ.",
+      "Sự ủy mị, mềm yếu đối với trẻ."
+    ],
+    "correct_answer": "Sự ủy mị, mềm yếu đối với trẻ.",
+    "seen_count": 2,
+    "explanation": "Tình cảm nghề dạy học đòi hỏi lòng yêu thương trẻ gắn với sự tôn trọng và yêu cầu hợp lý; sự ủy mị, mềm yếu sẽ làm giảm hiệu quả giáo dục."
+  },
+  {
+    "id": 39,
+    "question": "Muốn trở thành người đánh thức được những sức mạnh tiềm ẩn bên trong đứa trẻ, người thầy giáo cần phải có:",
+    "options": [
+      "Lý tưởng đào tạo thế hệ trẻ.",
+      "Năng lực hiểu học sinh.",
+      "Tri thức và tầm hiểu biết rộng.",
+      "Lòng yêu nghề, yêu trẻ."
+    ],
+    "correct_answer": "Năng lực hiểu học sinh.",
+    "seen_count": 3,
+    "explanation": "Chỉ khi có năng lực hiểu học sinh sâu sắc, giáo viên mới nhận ra tiềm năng, điểm mạnh của từng em để khơi dậy và phát triển chúng."
+  },
+  {
+    "id": 40,
+    "question": "Yếu tố quan trọng trong cấu trúc nhân cách, quyết định niềm tin chính trị, quyết định hành vi và ảnh hưởng của thầy giáo đối với trẻ là:",
+    "options": [
+      "Lý tưởng đào tạo thế hệ trẻ.",
+      "Phẩm chất đạo đức.",
+      "Thế giới quan khoa học.",
+      "Lòng yêu trẻ."
+    ],
+    "correct_answer": "Thế giới quan khoa học.",
+    "seen_count": 2,
+    "explanation": "Thế giới quan khoa học là hạt nhân trong cấu trúc nhân cách người thầy, chi phối lập trường, niềm tin chính trị, hành vi sư phạm và sức ảnh hưởng đến học sinh."
+  },
+  {
+    "id": 41,
+    "question": "Trong sự phát triển tâm lí của cá nhân, nền văn hóa xã hội có vai trò:",
+    "options": [
+      "Quyết định sự phát triển tâm lí của trẻ nhỏ.",
+      "Chỉ ảnh hưởng phần nào tới sự phát triển tâm lí của người trẻ tuổi.",
+      "Quy định trước sự phát triển tâm lí của con người.",
+      "Quyết định gián tiếp sự phát triển tâm lí của con người trong mỗi giai đoạn của cuộc đời."
+    ],
+    "correct_answer": "Quyết định gián tiếp sự phát triển tâm lí của con người trong mỗi giai đoạn của cuộc đời.",
+    "seen_count": 2,
+    "topic": "Những quy luật và yếu tố phát triển tâm lý chung",
+    "explanation": "Nền văn hóa xã hội chứa đựng kinh nghiệm lịch sử - xã hội, đóng vai trò quyết định gián tiếp đến sự phát triển tâm lí cá nhân thông qua hoạt động lĩnh hội."
+  },
+  {
+    "id": 42,
+    "question": "Tính tích cực hoạt động và giao tiếp của mỗi người trong cuộc sống có vai trò là:",
+    "options": [
+      "Quy định chiều hướng của sự phát triển tâm lí.",
+      "Tiền đề của sự phát triển tâm lí.",
+      "Quyết định trực tiếp sự phát triển tâm lí.",
+      "Điều kiện cần thiết của sự phát triển tâm lí."
+    ],
+    "correct_answer": "Quyết định trực tiếp sự phát triển tâm lí.",
+    "seen_count": 3,
+    "topic": "Những quy luật và yếu tố phát triển tâm lý chung",
+    "explanation": "Tính tích cực hoạt động và giao tiếp của chính cá nhân là yếu tố quyết định trực tiếp sự hình thành và phát triển tâm lí của mỗi người."
+  },
+  {
+    "id": 43,
+    "question": "Sự phát triển tâm lí trẻ em tuân theo:",
+    "options": [
+      "Quy luật sinh học.",
+      "Quy luật sinh học và quy luật xã hội.",
+      "Quy luật xã hội.",
+      "Không theo quy luật nào cả."
+    ],
+    "correct_answer": "Quy luật xã hội.",
+    "seen_count": 4,
+    "topic": "Những quy luật và yếu tố phát triển tâm lý chung",
+    "explanation": "Tâm lí người mang bản chất xã hội - lịch sử, vì vậy sự phát triển tâm lí trẻ em tuân theo các quy luật xã hội (không chỉ đơn thuần theo quy luật sinh học)."
+  },
+  {
+    "id": 44,
+    "question": "Nội dung hoạt động và giao tiếp của trẻ em được quy định bởi:",
+    "options": [
+      "Sự trưởng thành của các yếu tố thể chất.",
+      "Sự tương tác và phát triển của chính hoạt động và giao tiếp của trẻ em với hoàn cảnh sống và với người lớn.",
+      "Môi trường sống của trẻ.",
+      "Sự tác động của người lớn."
+    ],
+    "correct_answer": "Sự tương tác và phát triển của chính hoạt động và giao tiếp của trẻ em với hoàn cảnh sống và với người lớn.",
+    "seen_count": 4,
+    "topic": "Những quy luật và yếu tố phát triển tâm lý chung",
+    "explanation": "Nội dung hoạt động và giao tiếp của trẻ không có sẵn từ bẩm sinh mà được quy định bởi sự tương tác giữa trẻ với hoàn cảnh sống và với người lớn."
+  },
+  {
+    "id": 45,
+    "question": "Sự phát triển tâm lí của trẻ em diễn ra:",
+    "options": [
+      "Không phẳng lặng, mà có khủng hoảng và đột biến.",
+      "Phẳng lặng, không có khủng hoảng và đột biến.",
+      "Là một quá trình diễn ra cực kì nhanh chóng, nó không phẳng lặng mà có khủng hoảng và đột biến.",
+      "Diễn ra cực kỳ nhanh chóng."
+    ],
+    "correct_answer": "Là một quá trình diễn ra cực kì nhanh chóng, nó không phẳng lặng mà có khủng hoảng và đột biến.",
+    "seen_count": 2,
+    "topic": "Những quy luật và yếu tố phát triển tâm lý chung",
+    "explanation": "Sự phát triển tâm lí trẻ em diễn ra rất nhanh, không phẳng lặng mà có những giai đoạn chuyển tiếp kèm khủng hoảng và đột biến về chất."
+  },
+  {
+    "id": 46,
+    "question": "Theo X.L.Vưgôtxki, dạy học nhằm phát triển trí tuệ của trẻ em được thể hiện như thế nào?",
+    "options": [
+      "Dạy trẻ lặp lại hành vi của người khác.",
+      "Dạy trẻ phát triển công cụ văn hóa.",
+      "Dạy trẻ quan sát người khác thực hiện.",
+      "Dạy trẻ làm theo mẫu."
+    ],
+    "correct_answer": "Dạy trẻ phát triển công cụ văn hóa.",
+    "seen_count": 2,
+    "explanation": "Theo Vygotsky, dạy học phát triển trí tuệ chính là giúp trẻ lĩnh hội và sử dụng các công cụ văn hóa (ngôn ngữ, kí hiệu, khái niệm khoa học) để điều khiển hoạt động tâm lí."
+  },
+  {
+    "id": 47,
+    "question": "Thuyết điều kiện hóa tạo tác (Operant Conditioning) gắn với tên tuổi nhà tâm lý học nào?",
+    "options": [
+      "B.F. Skinner",
+      "I.P. Pavlov",
+      "A. Bandura",
+      "J. Watson"
+    ],
+    "correct_answer": "B.F. Skinner",
+    "seen_count": 4,
+    "topic": "Các lý thuyết tâm lý học phát triển và học tập",
+    "explanation": "Thuyết điều kiện hóa tạo tác (Operant Conditioning) do nhà tâm lý học hành vi người Mỹ B.F. Skinner xây dựng và phát triển."
+  },
+  {
+    "id": 48,
+    "question": "Nguyên nhân chủ yếu khiến thiếu niên thường dễ bị kích động, có cảm xúc mạnh, dễ bực tức, nổi khùng, phản ứng mạnh mẽ với tác động bên ngoài là do:",
+    "options": [
+      "Trẻ em ý thức về sự phát triển không cân đối của cơ thể.",
+      "Sự phát triển hệ xương mạnh hơn hệ cơ.",
+      "Sự phát triển mạnh nhưng thiếu cân đối của hệ tuần hoàn, ảnh hưởng tới hệ thần kinh.",
+      "Tuyến nội tiết hoạt động mạnh, ảnh hưởng tới hệ thần kinh."
+    ],
+    "correct_answer": "Tuyến nội tiết hoạt động mạnh, ảnh hưởng tới hệ thần kinh.",
+    "seen_count": 2,
+    "topic": "Tâm lý học lứa tuổi thiếu niên",
+    "explanation": "Ở tuổi dậy thì, các tuyến nội tiết hoạt động mạnh gây mất cân bằng tạm thời giữa hưng phấn và ức chế của hệ thần kinh, khiến thiếu niên dễ xúc động, bực tức."
+  },
+  {
+    "id": 49,
+    "question": "Yếu tố nào có ý nghĩa nhất trong mối quan hệ bạn bè của thiếu niên?",
+    "options": [
+      "Các phẩm chất tình bạn: tôn trọng, giúp đỡ nhau, trung thành…",
+      "Hình thức diện mạo của bạn.",
+      "Gần nhà nhau và gia đình có quan hệ thân thiện.",
+      "Bằng tuổi và học cùng lớp"
+    ],
+    "correct_answer": "Các phẩm chất tình bạn: tôn trọng, giúp đỡ nhau, trung thành…",
+    "seen_count": 4,
+    "topic": "Tâm lý học lứa tuổi thiếu niên",
+    "explanation": "Tình bạn tuổi thiếu niên đề cao các chuẩn mực đạo đức trong quan hệ như sự tôn trọng, trung thành, sẵn sàng giúp đỡ và bảo vệ lẫn nhau."
+  },
+  {
+    "id": 50,
+    "question": "Hãy chỉ ra đặc điểm không thể hiện tính phê phán của tư duy ở thiếu niên:",
+    "options": [
+      "Chỉ tiếp thu khi được chứng minh rõ ràng.",
+      "Luôn bướng bỉnh, nghi ngờ dù không có căn cứ.",
+      "Biết lập luận giải quyết vấn đề một cách có căn cứ.",
+      "Không dễ tin."
+    ],
+    "correct_answer": "Luôn bướng bỉnh, nghi ngờ dù không có căn cứ.",
+    "seen_count": 4,
+    "topic": "Tâm lý học lứa tuổi thiếu niên",
+    "explanation": "Tính phê phán của tư duy là biết phân tích, đánh giá có căn cứ khoa học; còn sự bướng bỉnh, nghi ngờ vô căn cứ không phải là biểu hiện của tư duy phê phán."
+  },
+  {
+    "id": 51,
+    "question": "Đặc điểm cơ bản trong hoạt động tư duy của tuổi thiếu niên là:",
+    "options": [
+      "Sự phát triển tư duy hình tượng dừng lại, tư duy trừu tượng phát triển mạnh.",
+      "Tư duy hình tượng và tư duy trừu tượng đều phát triển, nhưng chất lượng tư duy trừu tượng là không đồng đều ở mỗi học sinh.",
+      "Tư duy trừu tượng phát triển, chiếm ưu thế.",
+      "Tư duy trực quan - hình tượng phát triển mạnh."
+    ],
+    "correct_answer": "Tư duy hình tượng và tư duy trừu tượng đều phát triển, nhưng chất lượng tư duy trừu tượng là không đồng đều ở mỗi học sinh.",
+    "seen_count": 3,
+    "topic": "Tâm lý học lứa tuổi thiếu niên",
+    "explanation": "Ở tuổi thiếu niên, cả tư duy hình tượng và tư duy trừu tượng đều phát triển, nhưng mức độ phát triển tư duy trừu tượng còn chưa đồng đều giữa các học sinh."
+  },
+  {
+    "id": 52,
+    "question": "Phạm vi giao tiếp của thiếu niên với bạn bè là:",
+    "options": [
+      "Ban đầu phạm vi giao tiếp hẹp sau mở rộng dần.",
+      "Hẹp hơn học sinh nhỏ nhưng bền vững.",
+      "Rộng rãi và bền vững.",
+      "Từ phạm vi rộng nhưng chưa bền vững đến phạm vi hẹp nhưng bền vững, sâu sắc."
+    ],
+    "correct_answer": "Từ phạm vi rộng nhưng chưa bền vững đến phạm vi hẹp nhưng bền vững, sâu sắc.",
+    "seen_count": 4,
+    "topic": "Tâm lý học lứa tuổi thiếu niên",
+    "explanation": "Ban đầu thiếu niên giao tiếp rộng để tìm kiếm sự thừa nhận, sau đó dần thu hẹp lại thành những nhóm bạn thân bền vững và sâu sắc hơn."
+  },
+  {
+    "id": 53,
+    "question": "Trong các mối quan hệ xã hội, vị trí của thanh niên học sinh thường có tính chất:",
+    "options": [
+      "Xác định.",
+      "Hoàn toàn ổn định.",
+      "Không xác định.",
+      "Tương đối ổn định."
+    ],
+    "correct_answer": "Không xác định.",
+    "seen_count": 3,
+    "topic": "Tâm lý học lứa tuổi thanh niên (học sinh THPT)",
+    "explanation": "Thanh niên học sinh đang ở giai đoạn chuyển tiếp: không còn là trẻ con nhưng chưa hoàn toàn độc lập như người lớn, nên vị trí xã hội mang tính 'không xác định'."
+  },
+  {
+    "id": 54,
+    "question": "Ở lứa tuổi học sinh THPT, các em có khả năng vừa nghe giảng, vừa ghi chép, đồng thời vẫn có thể theo dõi được câu trả lời của bạn trong giờ học.... Điều này chứng tỏ sự phát triển và hoàn thiện của khả năng:",
+    "options": [
+      "Di chuyển và phân phối chú ý.",
+      "Tri giác.",
+      "Ghi nhớ hình tượng cụ thể và ghi nhớ ý nghĩa.",
+      "Tư duy trực quan hành động và tư duy ngôn ngữ."
+    ],
+    "correct_answer": "Di chuyển và phân phối chú ý.",
+    "seen_count": 2,
+    "topic": "Tâm lý học lứa tuổi thanh niên (học sinh THPT)",
+    "explanation": "Khả năng cùng lúc thực hiện nhiều hoạt động (nghe giảng, ghi chép, theo dõi bạn trả lời) chứng tỏ năng lực di chuyển và phân phối chú ý đã phát triển cao."
+  },
+  {
+    "id": 55,
+    "question": "Điểm nào không phù hợp với tình bạn của lứa tuổi thanh niên học sinh?",
+    "options": [
+      "Tình bạn rất bền vững.",
+      "Nhu cầu rất cao về bạn tâm tình.",
+      "Tình bạn chỉ được thiết lập trong lĩnh vực hoạt động học tập.",
+      "Rất sâu sắc và yêu cầu cao trong tình bạn."
+    ],
+    "correct_answer": "Tình bạn chỉ được thiết lập trong lĩnh vực hoạt động học tập.",
+    "seen_count": 2,
+    "topic": "Tâm lý học lứa tuổi thanh niên (học sinh THPT)",
+    "explanation": "Tình bạn tuổi thanh niên học sinh rất phong phú, vượt ra ngoài phạm vi học tập sang các lĩnh vực giải trí, sở thích, hoạt động xã hội và chia sẻ tâm tư."
+  },
+  {
+    "id": 56,
+    "question": "Điểm nào không phù hợp trong việc giáo dục của người lớn đối với lứa tuổi thanh niên học sinh?",
+    "options": [
+      "Quan tâm chỉ dẫn và giám sát thường xuyên, trực tiếp các hoạt động và quan hệ của các em trong mọi lĩnh vực.",
+      "Thiết lập quan hệ bình đẳng, tôn trọng và tin cậy các em.",
+      "Trợ giúp các em theo hướng tăng dần tính tự quyết định của các em trong hoạt động và quan hệ của mình.",
+      "Thường xuyên chú ý đến tính hai mặt của sự phát triển ở lứa tuổi này khi đưa ra các quyết định giáo dục."
+    ],
+    "correct_answer": "Quan tâm chỉ dẫn và giám sát thường xuyên, trực tiếp các hoạt động và quan hệ của các em trong mọi lĩnh vực.",
+    "seen_count": 4,
+    "topic": "Tâm lý học lứa tuổi thanh niên (học sinh THPT)",
+    "explanation": "Thanh niên học sinh có nhu cầu tự lập và tự trọng cao; việc giám sát quá chặt, can thiệp trực tiếp vào mọi lĩnh vực sẽ gây phản ứng ngược và kìm hãm sự trưởng thành."
+  },
+  {
+    "id": 57,
+    "question": "Trong lĩnh vực chọn nghề, với đa số thanh niên học sinh:",
+    "options": [
+      "Ít quan tâm, suy nghĩ, trăn trở trong việc quyết định lựa chọn nghề và trường học nghề sau khi tốt nghiệp THPT.",
+      "Chưa thực sự có nhu cầu lựa chọn nghề nghiệp cho tương lai của mình.",
+      "Nhu cầu lựa chọn nghề đã trở nên cấp thiết, nhất là lớp cuối cấp.",
+      "Chọn nghề và trường học nghề thường đúng đắn, phù hợp với bản thân và xã hội."
+    ],
+    "correct_answer": "Nhu cầu lựa chọn nghề đã trở nên cấp thiết, nhất là lớp cuối cấp.",
+    "seen_count": 3,
+    "topic": "Tâm lý học lứa tuổi thanh niên (học sinh THPT)",
+    "explanation": "Ở bậc THPT (đặc biệt cuối cấp), việc chọn nghề gắn liền với tương lai và ngưỡng cửa vào đời nên trở thành nhu cầu cấp thiết đối với đa số học sinh."
+  },
+  {
+    "id": 58,
+    "question": "Sự xuất hiện nhiều nhóm pha trộn bên cạnh những nhóm thuần nhất ở lứa tuổi đầu thanh niên là dấu hiệu chứng tỏ:",
+    "options": [
+      "Sự phức tạp hóa trong nhu cầu giao tiếp ở lứa tuổi này.",
+      "Sự lý tưởng hóa tình bạn của các em ở lứa tuổi này.",
+      "Sự tích cực hóa rõ rệt trong quan hệ bạn khác giới ở lứa tuổi này.",
+      "Sự đa dạng hóa các nhu cầu hoạt động của lứa tuổi này."
+    ],
+    "correct_answer": "Sự tích cực hóa rõ rệt trong quan hệ bạn khác giới ở lứa tuổi này.",
+    "seen_count": 3,
+    "topic": "Tâm lý học lứa tuổi thanh niên (học sinh THPT)",
+    "explanation": "Sự xuất hiện nhiều nhóm bạn pha trộn nam - nữ bên cạnh nhóm thuần nhất cho thấy quan hệ bạn khác giới ở tuổi đầu thanh niên phát triển tích cực và cởi mở hơn."
+  },
+  {
+    "id": 59,
+    "question": "Nếu hoạt động học tập của học sinh được thúc đẩy bởi động cơ quan hệ xã hội thì:",
+    "options": [
+      "Học sinh vẫn say sưa học tập, nhưng sự say sưa đó thường do sự hấp dẫn, lôi cuốn của một “cái khác” nằm ngoài mục đích trực tiếp của việc học.",
+      "Học sinh say sưa học vì bị hấp dẫn bởi tiến trình và kết quả học tập.",
+      "Học sinh thường không say sưa, không có khát vọng học tập.",
+      "Học sinh vẫn say sưa học tập do sự hấp dẫn của bản thân tri thức."
+    ],
+    "correct_answer": "Học sinh vẫn say sưa học tập, nhưng sự say sưa đó thường do sự hấp dẫn, lôi cuốn của một “cái khác” nằm ngoài mục đích trực tiếp của việc học.",
+    "seen_count": 2,
+    "explanation": "Động cơ quan hệ xã hội (học vì điểm số, khen thưởng, làm vui lòng cha mẹ...) vẫn có thể tạo hứng thú học, nhưng mục tiêu hướng tới là yếu tố bên ngoài chứ không phải bản thân tri thức."
+  },
+  {
+    "id": 60,
+    "question": "Kĩ năng là:",
+    "options": [
+      "Khả năng giải quyết các nhiệm vụ khác nhau của học tập.",
+      "Hành động được luyện tập nhiều lần.",
+      "Khả năng vận dụng tri thức và phương pháp giải quyết các nhiệm vụ học tập.",
+      "Hành động trí tuệ giải quyết các nhiệm vụ học tập."
+    ],
+    "correct_answer": "Khả năng vận dụng tri thức và phương pháp giải quyết các nhiệm vụ học tập.",
+    "seen_count": 2,
+    "explanation": "Kĩ năng là khả năng vận dụng những tri thức và phương pháp đã lĩnh hội để giải quyết thành công các nhiệm vụ học tập hoặc thực tiễn."
+  },
+  {
+    "id": 61,
+    "question": "Cơ sở của kĩ năng là:",
+    "options": [
+      "Sự nhanh trí và thảo vát của học sinh.",
+      "Tri thức và phương pháp đã học.",
+      "Năng lực học tập của học sinh.",
+      "Khả năng trí tuệ của học sinh."
+    ],
+    "correct_answer": "Tri thức và phương pháp đã học.",
+    "seen_count": 4,
+    "explanation": "Để hình thành kĩ năng, người học phải có nền tảng là tri thức khoa học và phương pháp hành động tương ứng đã được học."
+  },
+  {
+    "id": 62,
+    "question": "Khái niệm về một đối tượng nào đó của hiện thực khách quan là:",
+    "options": [
+      "Hình ảnh tâm lí về đối tượng.",
+      "Hệ thống những dấu hiệu khái quát và bản chất của đối tượng.",
+      "Năng lực thực tiễn của con người được kết tinh lại và được “gửi” vào đối tượng.",
+      "Bản thân đối tượng."
+    ],
+    "correct_answer": "Hệ thống những dấu hiệu khái quát và bản chất của đối tượng.",
+    "seen_count": 3,
+    "explanation": "Khái niệm là hình thức tư duy phản ánh hệ thống những dấu hiệu chung, khái quát và bản chất nhất của một lớp đối tượng trong hiện thực khách quan."
+  },
+  {
+    "id": 63,
+    "question": "Đối tượng của hoạt động dạy là:",
+    "options": [
+      "Những tri thức, kĩ năng, kĩ xảo.",
+      "Hoạt động học của học sinh.",
+      "Nền văn hóa - xã hội.",
+      "Sự phát triển tri tuệ và nhân cách của học sinh."
+    ],
+    "correct_answer": "Sự phát triển tri tuệ và nhân cách của học sinh.",
+    "seen_count": 3,
+    "explanation": "Đối tượng của hoạt động dạy không chỉ là bài giảng mà chính là sự phát triển trí tuệ và nhân cách toàn diện của người học."
+  },
+  {
+    "id": 64,
+    "question": "Bản chất của quá trình hình thành khái niệm là:",
+    "options": [
+      "Quá trình giáo viên mô tả giảng giải, minh họa, cho ví dụ để học sinh hiểu khái niệm.",
+      "Quá trình giáo viên tổ chức cho học sinh hành động với các đối tượng chứa đựng khái niệm, nhằm tách những thuộc tính chung, bản chất để khái quát thành khái niệm.",
+      "Quá trình học sinh thực hiện những hành động nhất định để đưa khái niệm từ ngoài vào trong.",
+      "Quá trình giáo viên giúp học sinh thực hiện một hệ thống hành động nhất định để đưa khái niệm từ ngoài vào trong."
+    ],
+    "correct_answer": "Quá trình giáo viên tổ chức cho học sinh hành động với các đối tượng chứa đựng khái niệm, nhằm tách những thuộc tính chung, bản chất để khái quát thành khái niệm.",
+    "seen_count": 4,
+    "explanation": "Bản chất của việc hình thành khái niệm là giáo viên tổ chức cho học sinh trực tiếp hành động với đối tượng chứa khái niệm để tách ra thuộc tính bản chất và khái quát hóa."
+  },
+  {
+    "id": 65,
+    "question": "Trong hoạt động học, việc tiếp thu tri thức về bản thân hoạt động học được tiến hành:",
+    "options": [
+      "Trước khi tiếp thu những tri thức, kĩ năng, kĩ xảo.",
+      "Độc lập với việc tiếp thu những tri thức, kĩ năng, kĩ xảo.",
+      "Đồng thời với việc tiếp thu những tri thức, kĩ năng, kĩ xảo.",
+      "Sau khi tiếp thu những tri thức, kĩ năng, kĩ xảo."
+    ],
+    "correct_answer": "Đồng thời với việc tiếp thu những tri thức, kĩ năng, kĩ xảo.",
+    "seen_count": 3,
+    "explanation": "Trong hoạt động học, học sinh vừa lĩnh hội tri thức, kĩ năng, kĩ xảo của môn học, vừa đồng thời lĩnh hội tri thức về chính cách học (phương pháp học)."
+  },
+  {
+    "id": 66,
+    "question": "∷ Trong tình huống phải đấu tranh giữa cái “tôi cần” và “tôi muốn” thì việc thực hiện hành vi đạo đức là kết quả của những yếu tố nào trong các yếu tố sau:",
+    "options": [
+      "Thiện chí, nghị lực và tri thức đạo đức.",
+      "Thói quen đạo đức.",
+      "Thiện chí và tri thức đạo đức.",
+      "Nghị lực và niềm tin đạo đức."
+    ],
+    "correct_answer": "Thiện chí, nghị lực và tri thức đạo đức.",
+    "seen_count": 3,
+    "explanation": "Khi xung đột giữa bổn phận ('tôi cần') và ham muốn ('tôi muốn'), hành vi đạo đức chỉ được thực hiện nhờ sự kết hợp của tri thức đạo đức, thiện chí và nghị lực."
+  },
+  {
+    "id": 67,
+    "question": "∷ Yếu tố quyết định trực tiếp trình độ đạo đức của mỗi học sinh là:",
+    "options": [
+      "Sự tu dưỡng của học sinh.",
+      "Việc tổ chức giáo dục của nhà trường.",
+      "Không khí rèn luyện đạo đức của tập thể học sinh.",
+      "Nền nếp sinh hoạt và tổ chức giáo dục của gia đình."
+    ],
+    "correct_answer": "Sự tu dưỡng của học sinh.",
+    "seen_count": 4,
+    "explanation": "Các tác động giáo dục bên ngoài chỉ phát huy hiệu quả thông qua sự tự giác rèn luyện; do đó sự tự tu dưỡng của bản thân học sinh quyết định trực tiếp trình độ đạo đức."
+  },
+  {
+    "id": 68,
+    "question": "∷ Để gia đình có ảnh hưởng giáo dục đạo đức tốt cho con em mình, gia đình KHÔNG NÊN làm điều nào dưới đây?",
+    "options": [
+      "Xác định rõ mục đích giáo dục cho con cái.",
+      "Giáo dục con ngay cả khi có mặt hay vắng mặt bố mẹ.",
+      "Ngăn cấm con em tiếp xúc với ảnh hưởng xấu từ bên ngoài.",
+      "Vừa khuyên răn con em vừa nêu tấm gương tốt của bố mẹ."
+    ],
+    "correct_answer": "Ngăn cấm con em tiếp xúc với ảnh hưởng xấu từ bên ngoài.",
+    "seen_count": 1,
+    "explanation": "Ngăn cấm cực đoan không giúp trẻ hình thành sức đề kháng đạo đức; gia đình nên giáo dục, định hướng để con biết phân biệt đúng sai và tự bảo vệ mình."
+  },
+  {
+    "id": 69,
+    "question": "∷ Uy quyền của cha mẹ có tác dụng tốt đến giáo dục đạo đức cho con cái là uy quyền được xây dựng trên cơ sở nào?",
+    "options": [
+      "Thái độ, hành vi mẫu mực của cha mẹ trong cuộc sống.",
+      "Tình yêu thương mãnh liệt.",
+      "Những lời khuyên răn về đạo đức, những câu chuyện kể về người tốt, việc tốt (giáo dục đạo đức).",
+      "Thỏa mãn mọi nhu cầu của con."
+    ],
+    "correct_answer": "Thái độ, hành vi mẫu mực của cha mẹ trong cuộc sống.",
+    "seen_count": 2,
+    "explanation": "Uy quyền giáo dục chân chính của cha mẹ không đến từ sự áp đặt hay dọa nạt mà được xây dựng từ chính lối sống, thái độ và hành vi mẫu mực hằng ngày."
+  },
+  {
+    "id": 70,
+    "question": "Khả năng đánh giá đúng đắn tài liệu học tập là thành phần của năng lực:",
+    "options": [
+      "Tri thức và tầm hiểu biết rộng.",
+      "Hiểu học sinh trong dạy học và giáo dục.",
+      "Nắm vững kĩ thuật dạy học.",
+      "Chế biến tài liệu."
+    ],
+    "correct_answer": "Chế biến tài liệu.",
+    "seen_count": 2,
+    "explanation": "Năng lực chế biến tài liệu bao gồm khả năng đánh giá đúng giá trị, cấu trúc lại và chuyển hóa tài liệu học tập sao cho phù hợp với trình độ học sinh."
+  },
+  {
+    "id": 71,
+    "question": "Năng lực hiểu học sinh trong quá trình dạy học và giáo dục là:",
+    "options": [
+      "Là phẩm chất đặc trưng của nghề dạy học.",
+      "Chỉ số cơ bản trong năng lực sư phạm.",
+      "Hạt nhân trong cấu trúc nhân cách người thầy giáo.",
+      "Là yếu tố quyết định sự thành bại của giáo viên trong hoạt động sư phạm."
+    ],
+    "correct_answer": "Là yếu tố quyết định sự thành bại của giáo viên trong hoạt động sư phạm.",
+    "seen_count": 4,
+    "explanation": "Hiểu học sinh giúp giáo viên chọn đúng phương pháp dạy học và ứng xử sư phạm phù hợp, do đó là yếu tố có ý nghĩa quyết định sự thành bại trong nghề dạy học."
+  },
+  {
+    "id": 72,
+    "question": "Yếu tố nào dưới đây không là đặc trưng của năng lực dạy học của người thầy giáo?",
+    "options": [
+      "Năng lực hiểu học sinh trong quá trình dạy học.",
+      "Năng lực ngôn ngữ và kĩ thuật dạy học.",
+      "Tri thức và tầm hiểu biết, năng lực chế biến tài liệu.",
+      "Năng lực cảm hóa học sinh."
+    ],
+    "correct_answer": "Năng lực cảm hóa học sinh.",
+    "seen_count": 2,
+    "explanation": "Năng lực cảm hóa học sinh thuộc nhóm năng lực giáo dục, không thuộc nhóm năng lực dạy học (hiểu học sinh, tri thức chuyên môn, chế biến tài liệu, kĩ thuật dạy học, ngôn ngữ)."
+  },
+  {
+    "id": 73,
+    "question": "Điểm nào dưới đây không phù hợp với nghề dạy học?",
+    "options": [
+      "Nghề làm cầu nối giữa quá khứ và tương lai.",
+      "Nghề tạo ra nhân cách con người.",
+      "Nghề tái sản xuất sức lao động cho xã hội.",
+      "Nghề tạo ra sản phẩm tiêu dùng cho xã hội."
+    ],
+    "correct_answer": "Nghề tạo ra sản phẩm tiêu dùng cho xã hội.",
+    "seen_count": 4,
+    "explanation": "Sản phẩm của nghề dạy học là nhân cách và trí tuệ của con người chứ không phải sản phẩm vật chất tiêu dùng thông thường."
+  },
+  {
+    "id": 74,
+    "question": "Hoàn cảnh sống của đứa trẻ, trước hết là hoàn cảnh gia đình là:",
+    "options": [
+      "Quyết định gián tiếp sự phát triển tâm lí.",
+      "Tiền đề của sự phát triển tâm lí.",
+      "Nguyên nhân của sự phát triển tâm lí.",
+      "Điều kiện cần thiết của sự phát triển tâm lí."
+    ],
+    "correct_answer": "Điều kiện cần thiết của sự phát triển tâm lí.",
+    "seen_count": 2,
+    "topic": "Những quy luật và yếu tố phát triển tâm lý chung",
+    "explanation": "Hoàn cảnh sống (trước hết là gia đình) tạo ra môi trường và điều kiện cần thiết ban đầu cho sự hình thành, phát triển tâm lí của trẻ em."
+  },
+  {
+    "id": 75,
+    "question": "Nguyên nhân cơ bản của sự phát triển tâm lí ở trẻ là:",
+    "options": [
+      "Hoàn cảnh sống và quan hệ của chính đứa trẻ.",
+      "Hoàn cảnh kinh tế của gia đình đứa trẻ.",
+      "Môi trường sống của trẻ.",
+      "Hoàn cảnh xã hội khi đứa trẻ ra đời."
+    ],
+    "correct_answer": "Hoàn cảnh sống và quan hệ của chính đứa trẻ.",
+    "seen_count": 2,
+    "topic": "Những quy luật và yếu tố phát triển tâm lý chung",
+    "explanation": "Nguyên nhân cơ bản thúc đẩy sự phát triển tâm lí trẻ là những mâu thuẫn nảy sinh trong hoàn cảnh sống và các mối quan hệ thực tiễn của chính đứa trẻ."
+  },
+  {
+    "id": 76,
+    "question": "Trẻ em là:",
+    "options": [
+      "Thực thể đang phát triển theo những quy luật của riêng nó.",
+      "Người lớn thu nhỏ lại.",
+      "Thực thể phát triển tự nhiên.",
+      "Thực thể phát triển độc lập."
+    ],
+    "correct_answer": "Thực thể đang phát triển theo những quy luật của riêng nó.",
+    "seen_count": 3,
+    "topic": "Những quy luật và yếu tố phát triển tâm lý chung",
+    "explanation": "Trẻ em không phải là 'người lớn thu nhỏ' mà là một thực thể đang phát triển theo những quy luật tâm - sinh lí đặc thù của riêng nó."
+  },
+  {
+    "id": 77,
+    "question": "Điều nào không thể hiện tính hai mặt trong điều kiện xã hội của sự phát triển tâm lí ở tuổi thanh niên học sinh?",
+    "options": [
+      "Thể chất của các em đang phát triển với tốc độ và nhịp độ nhanh dần đến cân đối, hài hòa.",
+      "Thái độ ứng xử của người lớn vừa khuyến khích xu hướng người lớn của các em, vừa yêu cầu các em tuân theo các yêu cầu của cha mẹ, giáo viên.",
+      "Trong gia đình các em đã có nhiều vai trò và trách nhiệm như của người lớn, nhưng các em vẫn bị phụ thuộc vào kinh tế gia đình.",
+      "Trong xã hội, các em đã có quyền công dân nhưng hoạt động chủ đạo của các em vẫn là hoạt động học tập."
+    ],
+    "correct_answer": "Thể chất của các em đang phát triển với tốc độ và nhịp độ nhanh dần đến cân đối, hài hòa.",
+    "seen_count": 2,
+    "topic": "Tâm lý học lứa tuổi thanh niên (học sinh THPT)",
+    "explanation": "Sự phát triển thể chất cân đối, hài hòa thuộc về đặc điểm sinh học, không phản ánh tính hai mặt trong điều kiện xã hội của tuổi thanh niên học sinh."
+  },
+  {
+    "id": 78,
+    "question": "Ở lứa tuổi thanh niên học sinh:",
+    "options": [
+      "Quan hệ với bạn cùng tuổi và quan hệ với người lớn có vị trí ngang bằng.",
+      "Quan hệ với bạn cùng tuổi có khuynh hướng thu hẹp về phạm vi, nhưng ảnh hưởng của nó đối với tuổi đầu thanh niên lại sâu sắc hơn quan hệ với người lớn.",
+      "Quan hệ với bạn cùng tuổi chiếm vị trí lớn hơn quan hệ với người lớn.",
+      "Quan hệ với người lớn vẫn chiếm ưu thế hơn so với bạn cùng tuổi."
+    ],
+    "correct_answer": "Quan hệ với bạn cùng tuổi chiếm vị trí lớn hơn quan hệ với người lớn.",
+    "seen_count": 2,
+    "topic": "Tâm lý học lứa tuổi thanh niên (học sinh THPT)",
+    "explanation": "Ở tuổi thanh niên học sinh, nhu cầu giao tiếp đồng đẳng tăng mạnh khiến quan hệ với bạn cùng tuổi chiếm vị trí rất lớn, nhiều khi lớn hơn quan hệ với người lớn."
+  },
+  {
+    "id": 79,
+    "question": "Khái niệm về một đối tượng nào đó có nguồn gốc trong:",
+    "options": [
+      "Định nghĩa khái niệm.",
+      "Bản thân đối tượng.",
+      "Tên gọi của đối tượng.",
+      "Tâm lí, tinh thần của con người."
+    ],
+    "correct_answer": "Bản thân đối tượng.",
+    "seen_count": 1,
+    "explanation": "Khái niệm có nguồn gốc khách quan từ chính bản thân đối tượng (những thuộc tính, mối liên hệ bản chất vốn có của đối tượng đó)."
+  },
+  {
+    "id": 80,
+    "question": "Nội dung và tính chất của sự tiếp xúc giữa người lớn với trẻ là:",
+    "options": [
+      "Điều kiện đầu tiên của sự phát triển tâm lí.",
+      "Nguyên nhân của sự phát triển tâm lí.",
+      "Yếu tố chủ đạo của sự phát triển tâm lí.",
+      "Khả năng của sự phát triển tâm lí."
+    ],
+    "correct_answer": "Yếu tố chủ đạo của sự phát triển tâm lí.",
+    "seen_count": 2,
+    "topic": "Những quy luật và yếu tố phát triển tâm lý chung",
+    "explanation": "Trong quá trình phát triển của trẻ, sự tiếp xúc, dẫn dắt và tổ chức hoạt động của người lớn giữ vai trò chủ đạo định hướng sự phát triển tâm lí."
+  },
+  {
+    "id": 81,
+    "question": "Thanh niên học sinh thường chịu ảnh hưởng nhiều hơn từ phía quan hệ nào?",
+    "options": [
+      "Với bạn cùng tuổi.",
+      "Bạn bè cùng tuổi hoặc người lớn ảnh hưởng nhiều tùy theo từng lĩnh vực và quan hệ.",
+      "Với người lớn.",
+      "Cả người lớn và bạn cùng tuổi ảnh hưởng như nhau."
+    ],
+    "correct_answer": "Bạn bè cùng tuổi hoặc người lớn ảnh hưởng nhiều tùy theo từng lĩnh vực và quan hệ.",
+    "seen_count": 2,
+    "topic": "Tâm lý học lứa tuổi thanh niên (học sinh THPT)",
+    "explanation": "Thanh niên học sinh không chịu ảnh hưởng một chiều mà tùy lĩnh vực: chuyện học hành, chọn nghề thường nghe người lớn; còn sở thích, giao tiếp, thời trang lại chịu ảnh hưởng nhiều từ bạn bè."
+  },
+  {
+    "id": 82,
+    "question": "Hứng thú học tập môn học của thanh niên học sinh thường được gắn liền với:",
+    "options": [
+      "Phương pháp giảng dạy của giáo viên bộ môn.",
+      "Kết quả học tập môn học.",
+      "Tính chất của môn học.",
+      "Khuynh hướng nghề nghiệp mà các em lựa chọn."
+    ],
+    "correct_answer": "Khuynh hướng nghề nghiệp mà các em lựa chọn.",
+    "seen_count": 3,
+    "topic": "Tâm lý học lứa tuổi thanh niên (học sinh THPT)",
+    "explanation": "Ở bậc THPT, hứng thú học tập các môn học có tính phân hóa rõ rệt và thường gắn chặt với định hướng nghề nghiệp mà học sinh lựa chọn."
+  },
+  {
+    "id": 83,
+    "question": "Thái độ học tập của thanh niên học sinh được thúc đẩy trước hết bởi:",
+    "options": [
+      "Động cơ thực tiễn, động cơ nhận thức và ý nghĩa xã hội của môn học.",
+      "Động cơ quan hệ xã hội.",
+      "Động cơ nhận thức và ý nghĩa xã hội của môn học.",
+      "Động cơ thực tiễn và động thừa nhận thức."
+    ],
+    "correct_answer": "Động cơ thực tiễn, động cơ nhận thức và ý nghĩa xã hội của môn học.",
+    "seen_count": 2,
+    "topic": "Tâm lý học lứa tuổi thanh niên (học sinh THPT)",
+    "explanation": "Thái độ học tập của thanh niên học sinh mang tính tự giác cao, được thúc đẩy chủ yếu bởi động cơ thực tiễn (thi cử, nghề nghiệp), động cơ nhận thức và ý nghĩa xã hội của môn học."
+  },
+  {
+    "id": 84,
+    "question": "Kinh nghiệm xã hội - lịch sử của mỗi cá nhân chủ yếu được hình thành bằng con đường:",
+    "options": [
+      "Bắt chước.",
+      "Theo cơ chế lĩnh hội (học tập).",
+      "Hành động có tính mò mẫm theo cơ chế thử - sai.",
+      "Di truyền từ thế hệ trước theo con đường sinh học."
+    ],
+    "correct_answer": "Theo cơ chế lĩnh hội (học tập).",
+    "seen_count": 2,
+    "topic": "Những quy luật và yếu tố phát triển tâm lý chung",
+    "explanation": "Khác với kinh nghiệm sinh học truyền qua di truyền, kinh nghiệm xã hội - lịch sử của loài người được mỗi cá nhân chiếm lĩnh chủ yếu qua con đường lĩnh hội (học tập)."
+  },
+  {
+    "id": 85,
+    "question": "Nguyên nhân chủ yếu gây ra xung đột giữa thiếu niên và người lớn là:",
+    "options": [
+      "Thiếu niên luôn ngang bướng để chứng tỏ mình đã lớn.",
+      "Người lớn không hiểu thiếu niên và vẫn đối xử với các em như trẻ con.",
+      "Hoạt động thần kinh của thiếu niên không cân bằng.",
+      "Phản ứng tất yếu của lứa tuổi không thể khắc phục được."
+    ],
+    "correct_answer": "Người lớn không hiểu thiếu niên và vẫn đối xử với các em như trẻ con.",
+    "seen_count": 2,
+    "topic": "Tâm lý học lứa tuổi thiếu niên",
+    "explanation": "Xung đột giữa thiếu niên và người lớn chủ yếu xảy ra khi các em đã có ý thức tự lập nhưng người lớn vẫn giữ thái độ áp đặt, đối xử như với trẻ nhỏ."
+  },
+  {
+    "id": 86,
+    "question": "Điểm nào không đúng với đặc điểm tâm lý tuổi đầu thanh niên hiện nay?",
+    "options": [
+      "Nhu cầu kết bạn của tuổi đầu thanh niên cao và tình bạn rất bền vững.",
+      "Như cầu lựa chọn nghề nghiệp dần trở thành vấn đề cấp thiết trong đời sống của các em.",
+      "Quan hệ bạn bè chiếm vị trí thứ yếu so với quan hệ với người lớn hay với trẻ em nhỏ tuổi hơn.",
+      "Hình ảnh về thân thể của mình là một thành tố quan trọng trong tự ý thức của các em."
+    ],
+    "correct_answer": "Quan hệ bạn bè chiếm vị trí thứ yếu so với quan hệ với người lớn hay với trẻ em nhỏ tuổi hơn.",
+    "seen_count": 2,
+    "topic": "Tâm lý học lứa tuổi thanh niên (học sinh THPT)",
+    "explanation": "Ở tuổi đầu thanh niên, quan hệ bạn bè giữ vị trí rất quan trọng (thậm chí chủ đạo trong đời sống tinh thần) chứ không phải vị trí thứ yếu."
+  },
+  {
+    "id": 87,
+    "question": "Đặc trưng trong nội dung phát triển của tuổi thanh niên học sinh được quy định chủ yếu bởi yếu tố:",
+    "options": [
+      "Đặc trưng hoạt động học tập, hoạt động xã hội và giao tiếp của học sinh trong điều kiện xã hội nhất định.",
+      "Độ tuổi sinh học.",
+      "Điều kiện xã hội mà trẻ em sống và hoạt động.",
+      "Sự phát triển cơ thể."
+    ],
+    "correct_answer": "Đặc trưng hoạt động học tập, hoạt động xã hội và giao tiếp của học sinh trong điều kiện xã hội nhất định.",
+    "seen_count": 2,
+    "topic": "Tâm lý học lứa tuổi thanh niên (học sinh THPT)",
+    "explanation": "Nội dung phát triển tâm lí tuổi thanh niên học sinh được quy định chủ yếu bởi đặc trưng của hoạt động học tập, hoạt động xã hội và giao tiếp trong bối cảnh xã hội cụ thể."
+  },
+  {
+    "id": 88,
+    "question": "Điểm đặc trưng trong nhận thức của thanh niên học sinh là:",
+    "options": [
+      "Chuyển từ tính không chủ định sang có chủ định.",
+      "Cả tính có chủ đích và tính không chủ định cùng phát triển.",
+      "Tính không chủ định phát triển mạnh và chiếm ưu thế.",
+      "Tính có chủ định phát triển mạnh, chiếm ưu thế."
+    ],
+    "correct_answer": "Tính có chủ định phát triển mạnh, chiếm ưu thế.",
+    "seen_count": 2,
+    "topic": "Tâm lý học lứa tuổi thanh niên (học sinh THPT)",
+    "explanation": "Nhận thức của thanh niên học sinh (tri giác, chú ý, trí nhớ, tư duy) nổi bật ở tính có chủ định phát triển mạnh và chiếm ưu thế rõ rệt."
+  },
+  {
+    "id": 89,
+    "question": "Hoạt động và giao tiếp của trẻ em trong quá trình phát triển được diễn ra:",
+    "options": [
+      "Quy định bởi sự trưởng thành của các yếu tố thể chất.",
+      "Dưới sự định hướng, hướng dẫn và kiểm soát của người lớn.",
+      "Độc lập.",
+      "Quy định bởi người lớn và xã hội."
+    ],
+    "correct_answer": "Dưới sự định hướng, hướng dẫn và kiểm soát của người lớn.",
+    "seen_count": 1,
+    "source": "tracnghiemtamlyhoc2.html",
+    "topic": "Những quy luật và yếu tố phát triển tâm lý chung",
+    "explanation": "Hoạt động và giao tiếp của trẻ không diễn ra hoàn toàn tự phát mà luôn có sự định hướng, hướng dẫn và kiểm soát ở mức độ phù hợp từ người lớn."
+  },
+  {
+    "id": 90,
+    "question": "Trong quá trình phát triển tâm lí cá nhân, các giai đoạn phát triển là:",
+    "options": [
+      "Các giai đoạn phát triển tâm lí do sự phát triển cơ thể quy định.",
+      "Là kết quả của sự tích lũy các tri thức, kĩ năng, kĩ xảo của cá nhân.",
+      "Có tính tuyệt đối.",
+      "Chỉ có ý nghĩa tương đối."
+    ],
+    "correct_answer": "Chỉ có ý nghĩa tương đối.",
+    "seen_count": 1,
+    "source": "tracnghiemtamlyhoc2.html",
+    "topic": "Những quy luật và yếu tố phát triển tâm lý chung",
+    "explanation": "Các mốc phân chia giai đoạn phát triển tâm lí chỉ mang tính tương đối vì tốc độ và biểu hiện phát triển còn phụ thuộc vào điều kiện sống, giáo dục và đặc điểm cá nhân."
+  },
+  {
+    "id": 91,
+    "question": "Một giáo viên chủ nhiệm lớp đã đề ra quy định: \"Học sinh đi học đúng giờ thì không phải dọn vệ sinh lớp học\". Người giáo viên đó đã áp dụng cách thức nào để thúc đẩy hành vi đi học đúng giờ của học sinh?",
+    "options": [
+      "Củng cố âm tính.",
+      "Trừng phạt dương tính.",
+      "Củng cố dương tính.",
+      "Trừng phạt âm tính."
+    ],
+    "correct_answer": "Củng cố âm tính.",
+    "seen_count": 1,
+    "source": "tracnghiemtamlyhoc2.html",
+    "topic": "Các lý thuyết tâm lý học phát triển và học tập",
+    "explanation": "Củng cố âm tính là việc loại bỏ một kích thích khó chịu (không phải dọn vệ sinh) khi học sinh thực hiện hành vi mong muốn (đi học đúng giờ) nhằm tăng tần suất hành vi đó."
+  },
+  {
+    "id": 92,
+    "question": "Theo X.L.Vugôtxki, dạy học nhằm phát triển trí tuệ của trẻ em được thể hiện như thế nào?",
+    "options": [
+      "Dạy trẻ làm theo mẫu.",
+      "Dạy trẻ quan sát người khác thực hiện.",
+      "Dạy trẻ lặp lại hành vi của người khác.",
+      "Dạy trẻ phát triển công cụ văn hóa."
+    ],
+    "correct_answer": "Dạy trẻ phát triển công cụ văn hóa.",
+    "seen_count": 1,
+    "source": "tracnghiemtamlyhoc2.html",
+    "topic": "Các lý thuyết tâm lý học phát triển và học tập",
+    "explanation": "Theo Vygotsky, dạy học phát triển trí tuệ chính là giúp trẻ lĩnh hội và sử dụng các công cụ văn hóa (ngôn ngữ, kí hiệu, khái niệm khoa học) để điều khiển hoạt động tâm lí."
+  },
+  {
+    "id": 93,
+    "question": "Vận dụng lý thuyết \"Vùng phát triển gần\" trong dạy học, người giáo viên cần lựa chọn phương án nào cho phù hợp?",
+    "options": [
+      "Sử dụng phương pháp giảng giải.",
+      "Sử dụng phương pháp quan sát.",
+      "Sử dụng phương pháp \"giàn giáo\".",
+      "Sử dụng phương pháp thuyết trình."
+    ],
+    "correct_answer": "Sử dụng phương pháp \"giàn giáo\".",
+    "seen_count": 1,
+    "source": "tracnghiemtamlyhoc2.html",
+    "topic": "Các lý thuyết tâm lý học phát triển và học tập",
+    "explanation": "Vận dụng 'Vùng phát triển gần' (Vygotsky), giáo viên dùng phương pháp 'giàn giáo' (scaffolding): hỗ trợ vừa đủ khi học sinh gặp khó khăn rồi giảm dần khi các em tự làm được."
+  },
+  {
+    "id": 94,
+    "question": "Nguyên nhân khiến thiếu niên thường mỏi mệt, chóng mặt, hoa mắt... chủ yếu là do:",
+    "options": [
+      "Sự phát triển mạnh nhưng thiếu cân đối của hệ cơ.",
+      "Sự phát triển mạnh nhưng thiếu cân đối của hệ tuần hoàn.",
+      "Sự phát dục.",
+      "Sự phát triển mạnh nhưng thiếu cân đối của hệ xương."
+    ],
+    "correct_answer": "Sự phát triển mạnh nhưng thiếu cân đối của hệ tuần hoàn.",
+    "seen_count": 1,
+    "source": "tracnghiemtamlyhoc2.html",
+    "topic": "Tâm lý học lứa tuổi thiếu niên",
+    "explanation": "Ở tuổi thiếu niên, tim phát triển nhanh nhưng mạch máu phát triển chậm hơn, gây mất cân đối hệ tuần hoàn tạm thời dẫn đến hay mỏi mệt, chóng mặt, hoa mắt."
+  },
+  {
+    "id": 95,
+    "question": "Sự phát triển về cơ thể ở tuổi thanh niên học sinh diễn ra:",
+    "options": [
+      "Nhanh, mạnh và có nhiều biến động.",
+      "Mạnh mẽ và cân đối.",
+      "Mạnh mẽ nhưng không cân đối.",
+      "Tương đối êm ả và cân đối."
+    ],
+    "correct_answer": "Tương đối êm ả và cân đối.",
+    "seen_count": 1,
+    "source": "tracnghiemtamlyhoc2.html",
+    "topic": "Tâm lý học lứa tuổi thanh niên (học sinh THPT)",
+    "explanation": "So với giai đoạn dậy thì đầy biến động ở tuổi thiếu niên, sự phát triển cơ thể ở tuổi thanh niên học sinh diễn ra tương đối êm ả, ổn định và cân đối hơn."
+  }
+]
